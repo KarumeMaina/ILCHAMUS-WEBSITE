@@ -1,23 +1,40 @@
-# ILCHAMUS Indigenous Women and Youth Network website (v2)
+# ILCHAMUS Indigenous Women and Youth Network
 
-Static site, no build step. Open `index.html` in a browser, or upload the whole folder to any web host.
+*Our Heritage, Our Strength, Our Future — Baringo County, Kenya*
 
-## What changed from the previous version
-- Mobile menu, forms, gallery filter and viewer, and donation tabs now work on every page (one small script: `js/ilchamus.js`, plus Bootstrap).
-- Removed the unused template libraries and about 225 unused or empty image files. Size went from 7.4 MB to about 1.4 MB.
-- Removed stock photos of children. Branded pattern tiles stand in until you add your own photos.
-- Real ILCHAMUS logo added (header, footer, hero, favicon). It was cropped from a card photo, so replace `images/logo.png` with the original artwork when you have it.
-- Icons are now bundled locally (`webfonts/`), so they work offline and without a CDN.
-- Footer contrast fixed, no horizontal scrolling on phones, "and" used instead of "&", skip link and social-sharing tags added to every page.
+Official website for the **ILCHAMUS Indigenous Women and Youth Network**, a community-led organization based in Baringo County, Kenya. The network empowers indigenous women and youth to build sustainable livelihoods, lead with confidence, champion their rights, and carry their cultural heritage forward.
 
-## Replace before going live (search for `PLACEHOLDER`, `[INSERT` and `href="#"`)
-- Photos: `images/abt1.jpg`, `abt2.jpg`, `abt3.jpg` (home story), `cta-bg1.jpg`, `serv-i1.png` to `serv-i4.png` (program icons), `footer-bg.jpg`. Keep the filenames or edit the pages.
-- Stats, story, leadership names, heritage text (confirm with elders), registration number.
-- Donation details (Paybill, Till, bank). They are not live until you add real numbers.
-- Social links, map embed, report downloads.
-- Phone lines: assign departments once confirmed.
-- `og:image` in each page head: make it an absolute URL once the domain is live.
+## About ILCHAMUS
 
-## Make the forms send real messages
-Forms currently validate and show a demo message only. To send for real, create a form at formspree.io (or similar) and add its address to each form tag, for example:
-`<form class="js-form" data-endpoint="https://formspree.io/f/YOUR_ID">`
+Grounded in the traditions and resilience of the Ilchamus community around Lake Baringo, the organization focuses on four core pillars:
+
+- **Sustainable Livelihoods & Economic Empowerment** – Supporting women-led enterprises, beadwork cooperatives, climate-smart agriculture, and financial literacy.
+- **Youth Leadership & Mentorship** – Equipping young people with advocacy skills, education support, and mentorship to shape community decisions.
+- **Heritage & Culture** – Preserving and celebrating indigenous Ilchamus traditions, knowledge, and identity for future generations.
+- **Environmental Conservation & Climate Resilience** – Leading grassroots initiatives that protect Lake Baringo and strengthen local resilience to climate change.
+
+## Website Overview
+
+This is a lightweight, fast-loading static website built with HTML, CSS, JavaScript, and Bootstrap—no build step or backend server required.
+
+### Key Features
+- **Interactive Rotating Hero** – Auto-rotating glassmorphism hero card highlighting ILCHAMUS's mission, livelihoods, youth leadership, and heritage.
+- **Responsive Design** – Adapts smoothly across desktop, tablet, and mobile screens with a frosted-glass floating navigation bar and accessible skip links.
+- **Programs & Impact** – Dedicated sections showcasing community programs, impact stories, and a filterable photo gallery with a built-in lightbox viewer.
+- **Get Involved & Donations** – Information on partnerships, volunteering, and tabbed donation options.
+- **Offline-Ready Icons** – Bundled locally in `webfonts/` so icons render reliably without external CDNs.
+
+## Project Structure
+
+```text
+ilchamus-website-V2/
+├── index.html          # Home page
+├── about.html          # About ILCHAMUS, story, and leadership
+├── programs.html       # Community programs and initiatives
+├── impact.html         # Impact highlights and filterable gallery
+├── get-involved.html   # Partnerships, volunteering, and donations
+├── contact.html        # Contact details and inquiry form
+├── css/                # Stylesheets (including ilchamus-theme.css)
+├── js/                 # Interactive scripts (ilchamus.js & vendor libraries)
+├── images/             # Logo, banners, and media assets
+└── webfonts/           # Locally bundled icon fonts
